@@ -71,57 +71,61 @@ int main()
 
     przepisztrojkat(t1, &t2);
 
-    cout << "Trojkat 2 po przepisaniu: a = " << t2.a
-        << ", b = " << t2.b << ", c = " << t2.c << endl;
+    cout << "Trojkat 2 po przepisaniu: a = " << t2.a << ", b = " << t2.b << ", c = " << t2.c << endl;
 
-      
-
+         
     //zadanie 4
     ksiazka a;
-    a.tytul = "KsiazkaPierwsza\n";
-    a.autor = "JanPierwszy\n";
+    a.tytul = "KsiazkaPierwsza";
+    a.autor = "JanPierwszy";
     a.rok = 2005;
     a.strony = 230;
 
     ksiazka b;
-    b.tytul = "KsiazkaDruga\n";
-    b.autor = "JanDrugi\n";
+    b.tytul = "KsiazkaDruga";
+    b.autor = "JanDrugi";
     b.rok = 2015;
     b.strony = 250;
 
-    cout << "Informacje o pierwszej ksiazce: \n" << a.tytul << a.autor << a.rok << endl << a.strony << endl;
-    cout << endl <<"Informacje o drugiej ksiazce: \n" << b.tytul << b.autor << b.rok << endl << b.strony;
+    cout << "Informacje o pierwszej ksiazce: \n" << a.tytul << endl << a.autor <<endl<< a.rok << endl << a.strony << endl;
+    cout << endl <<"Informacje o drugiej ksiazce: \n" << b.tytul << endl <<b.autor <<endl<< b.rok << endl << b.strony;
     
-
+    */
+    /*
     //zadanie 5
     produkt cos[5];
+    double lacznawartosc=0;
 
     for (int i = 0; i < 5; i++) {
         cout << "Produkt " << i + 1 << endl;
         cout << "Nazwa: ";
         cin >> cos[i].nazwa;
-        cout << endl<<  "Cena: ";
+        cout <<"Cena: ";
         cin >> cos[i].cena;
-        cout << endl << "Liczba sztuk w magazynie: ";
+        cout << "Liczba sztuk w magazynie: ";
         cin >> cos[i].ilosc;
+        lacznawartosc = lacznawartosc + (cos[i].cena * cos[i].ilosc);
+        cout << endl;
     }
-    cout << endl;
+    
 
     for (int i = 0; i < 5;i++) {
         cout << endl << endl;
         cout << "Produkt: " << cos[i].nazwa << endl;
-        cout << "Cena: " << cos[i].cena << endl;
-        cout << "Pozostalo " << cos[i].ilosc << " sztuk w magazynie.";
+        cout << "\t Cena: " << cos[i].cena << endl;
+        cout << "\t Pozostalo " << cos[i].ilosc << " sztuk.";
+        cout << endl ;
     }
+    cout << endl << "Laczna wartosc produktow: " << lacznawartosc;
 
-
+*/
+    /*
     //zadanie 6
 
     Student osoba[5];
     double suma = 0;
     int licznik=0;
-
-    int max = osoba[0].ocena;
+    int max = 0;
 
     for (int i = 0; i < 5; i++) {
         
@@ -137,8 +141,10 @@ int main()
         suma = suma + osoba[i].ocena;
         licznik++;
 
-        if (max < osoba[i].ocena) {
-            max = osoba[i].ocena;
+       
+
+        if (osoba[max].ocena < osoba[i].ocena) {
+            max = i;
         }
 
         
@@ -149,6 +155,8 @@ int main()
     int srednia = 0;
     srednia = suma / licznik;
     cout << "Srednia ocen studentow wynosi: " << suma / licznik << endl;
+
+    cout << "Najwyzsza ocene (" << osoba[max].ocena << ") ma " << osoba[max].imie <<" "<< osoba[max].nazwisko << endl;
     
     cout << "Studenci, ktorych ocena jest powyzej sredniej: \n";
 
@@ -159,9 +167,27 @@ int main()
     }
       
     }
-    */
-
+    
+*/
+/*
 //zadanie 7
+Osoba czlowiek;
+cout << "Podaj dane.\n Podaj imie: ";
+cin >> czlowiek.imie;
+cout << " Podaj nazwisko: ";
+cin >> czlowiek.nazwisko;
+cout << " Podaj dzien urodzenia ";
+cin >> czlowiek.urodziny.dzien;
+cout << " Podaj miesiac urodzenia: ";
+cin >> czlowiek.urodziny.miesiac;
+cout << " Podaj rok urodzenia ";
+cin >> czlowiek.urodziny.rok;
+
+cout << endl << endl;
+cout << "Twoje dane: " << czlowiek.imie << " " << czlowiek.nazwisko <<
+" ur. " << czlowiek.urodziny.dzien << "." << czlowiek.urodziny.miesiac << "." << czlowiek.urodziny.rok << endl;;
+
+*/
 
   
 }
