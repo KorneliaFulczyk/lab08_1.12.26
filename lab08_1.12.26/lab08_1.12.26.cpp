@@ -2,6 +2,7 @@
 //
 
 #include <iostream>
+#include <string>
 using namespace std;
 
 struct Punkt {
@@ -39,11 +40,11 @@ struct DataUrodzenia {
 
 struct Osoba {
     string imie, nazwisko;
-    DataUrodzenia 
+    DataUrodzenia urodziny;
 };
 
 int pole(Prostokat);
-void przepisztrojkat(trojkat);
+void przepisztrojkat(trojkat t1, trojkat* t2);
 int main()
 {
     /*
@@ -63,7 +64,7 @@ int main()
 
     cout << "Pole prostokata wynosi: " << pole;
     
-
+    */
     //zadanie 3
     trojkat t1 = { 3.0, 4.0, 5.0 };
     trojkat t2;
@@ -73,7 +74,7 @@ int main()
     cout << "Trojkat 2 po przepisaniu: a = " << t2.a
         << ", b = " << t2.b << ", c = " << t2.c << endl;
 
-        
+      /*  
 
     //zadanie 4
     ksiazka a;
@@ -174,8 +175,8 @@ int pole(Prostokat x) {
 }
 
 
-void przepiszTrojkat(trojkat t1, trojkat *t2){
-    t1 = *t2;
+void przepisztrojkat(trojkat t1, trojkat *t2){
+    *t2=t1;
 
 }
 
